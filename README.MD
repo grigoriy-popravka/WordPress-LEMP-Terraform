@@ -97,7 +97,7 @@ Internet
 * [Terraform](https://developer.hashicorp.com/terraform/downloads) `>= 1.5`
 * [Yandex Cloud CLI (`yc`)](https://yandex.cloud/docs/cli/quickstart) configured with an authorized profile
 * An existing Yandex Cloud **Cloud ID** and **Folder ID**
-* An SSH key pair on your local machine (e.g., `/opt/project/.ssh/wp_vm_key.pub`)
+* An SSH key pair on your local machine (e.g., `~/WordPress-LEMP-Terraform/project/.ssh/wp_vm_key.pub`)
 
 ---
 
