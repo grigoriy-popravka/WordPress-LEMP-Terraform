@@ -159,10 +159,10 @@ terraform apply
    ```bash
    terraform output
    ```
-2. Open `http://<vm_external_ip>/` in your browser to complete the WordPress initial setup wizard.
+2. Open `http://<wp_vm_external_ip>/` in your browser to complete the WordPress initial setup wizard.
 3. *(Optional)* SSH into the VM to inspect `cloud-init` logs and service status:
    ```bash
-   ssh -i ~/.ssh/<your-private-key> ubuntu@<vm_external_ip>
+   ssh -i ~/WordPress-LEMP-Terraform/project/.ssh/wp_vm_key ubuntu@<wp_vm_external_ip>
    sudo cat /var/log/cloud-init-output.log
    sudo nginx -t
    ls -l /var/www/wordpress/wp-config.php
